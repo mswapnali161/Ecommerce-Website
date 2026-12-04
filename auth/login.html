@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red Login Page</title>
+    <link rel="stylesheet" href="./login.css">
+</head>
+<body>
+
+    <div class="login-container">
+
+        <h1>RED LOGIN</h1>
+        <h2>WELCOME BACK!!!</h2>
+
+        <form id="formId">
+
+            <input type="email"
+                   id="email"
+                   placeholder="Enter Email"
+                   required>
+
+            <input type="password"
+                   id="password"
+                   placeholder="Enter Password"
+                   required
+                   value="ABCabc@123"
+                   >
+
+            <div id="error-warnings"></div>
+
+            <button type="submit">LOGIN</button>
+
+        </form>
+
+        <p>Don't have an account?
+            <a href="signup.html">Sign Up</a>
+        </p>
+
+    </div>
+
+    <!-- <script src="./login/login.js"></script> -->
+<script type="module" src="./login/login.js"></script>
+</body>
+</html>
